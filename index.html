@@ -5,212 +5,250 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>DayBreak: Run Till Sunrise</title>
     <meta name="description" content="Jay put on a Halloween mask a day early. Now it won't come off, and the LeDuck family is out with nets, stakes and a shotgun. Outrun them till sunrise. Coming to iPhone and Android." />
-    <meta name="theme-color" content="#140f2e" />
+    <meta name="theme-color" content="#f3ead6" />
     <meta property="og:title" content="DayBreak: Run Till Sunrise" />
-    <meta property="og:description" content="A hand-painted runner. Outrun the LeDuck family till sunrise." />
-    <meta property="og:image" content="./art/title_bg.webp" />
+    <meta property="og:description" content="Zombie loose in Ducktown. A hand-painted runner: outrun the LeDuck family till sunrise." />
+    <meta property="og:image" content="./assets/chase-CvS8hRNL.jpg" />
     <link rel="icon" href="./favicon.svg" />
-    <script type="module" crossorigin src="./assets/index-BiDClA3U.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/site-KqXwMCKg.css">
+    <script type="module" crossorigin src="./assets/index-CSSEOG9P.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/site-DdVpkvI9.css">
   </head>
   <body>
-    <a class="skip" href="#story">Skip to the story</a>
+    <a class="skip" href="#front">Skip to the front page</a>
 
-    <header class="nav" id="nav">
-      <a class="nav-logo" href="#top" aria-label="DayBreak, back to the top"><span class="art" data-art="ui_logo"></span></a>
-      <nav aria-label="Sections">
-        <a href="#story">The story</a>
-        <a href="#ducktown">Ducktown</a>
-        <a href="#traps">Traps</a>
-        <a href="#wardrobe">Wardrobe</a>
-        <a href="#styles">Art</a>
-        <a href="#nights">More nights</a>
-        <a href="#chronicle">Lore</a>
-      </nav>
-      <button class="snaps" id="snaps" type="button" aria-label="Cryptids snapped">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h3l2-2.5h6L17 7h3a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V8a1 1 0 0 1 1-1Zm8 10a4 4 0 1 0 0-8 4 4 0 0 0 0 8Z" /></svg>
-        <span id="snap-count">0/4</span>
-      </button>
-      <div class="night-meter" aria-hidden="true"><div class="night-fill" id="night-fill"></div></div>
-    </header>
-
-    <main>
-      <!-- the advert -->
-      <section class="hero" id="top">
-        <div class="hero-bg art" data-art="title_bg" data-cover></div>
-        <div class="hero-copy">
-          <h1 class="hero-logo"><span class="art" data-art="ui_logo"></span><span class="sr">DayBreak</span></h1>
-          <p class="tagline">Run till sunrise.</p>
-          <p class="pitch">Jay put on a Halloween mask a day early. Now it won’t come off, and the LeDuck family is out with nets, stakes and a shotgun. Outrun them through the farm, the marsh and the forest until the sun comes up, then do it all again next Halloween.</p>
-          <div class="ctas">
-            <span class="cta cta-soon">Coming soon to iPhone and Android</span>
-            <a class="cta cta-ghost" href="#story">Start the story ↓</a>
-          </div>
+    <div class="paper">
+      <!-- the masthead -->
+      <header class="masthead" id="top">
+        <div class="mast-top">
+          <span class="label ink">Late edition</span>
+          <span class="motto">“If it’s strange, the LeDucks are after it.”</span>
+          <button class="snaps" id="snaps" type="button" aria-label="Cryptids photographed">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h3l2-2.5h6L17 7h3a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V8a1 1 0 0 1 1-1Zm8 10a4 4 0 1 0 0-8 4 4 0 0 0 0 8Z" /></svg>
+            <span id="snap-count">0/4</span>
+          </button>
         </div>
-        <div class="chase" aria-hidden="true">
-          <div class="chase-ground art" data-art="ground_farm" data-tile></div>
-          <div class="chase-truck"><span class="art" data-art="veh_pickup"></span></div>
-          <div class="chase-jay"><span class="art" data-art="jay_run" data-sheet></span></div>
+        <hr class="rule" />
+        <p class="nameplate">The Ducktown Chronicle</p>
+        <hr class="rule2" />
+        <div class="dateline">
+          <span>Ducktown, Louisiana</span>
+          <span>October 30</span>
+          <span>Sunrise: the curse breaks</span>
         </div>
-      </section>
+        <hr class="rule" />
+        <nav class="sections" aria-label="Sections">
+          <button class="sections-toggle" id="sections-toggle" type="button" aria-expanded="false" aria-controls="sections-list">Sections</button>
+          <ul id="sections-list">
+            <li><a href="#front">Front page</a></li>
+            <li><a href="#story">In pictures</a></li>
+            <li><a href="#sports">Sports</a></li>
+            <li><a href="#society">Society</a></li>
+            <li><a href="#almanac">Almanac</a></li>
+            <li><a href="#arts">Arts</a></li>
+            <li><a href="#classifieds">Classifieds</a></li>
+          </ul>
+        </nav>
+        <hr class="rule" />
+      </header>
 
-      <!-- the opening comic -->
-      <section class="section" id="story">
-        <header class="section-head">
-          <p class="kicker">Chapter one</p>
-          <h2>One day early</h2>
-          <p class="lede">How a sophomore ended up running for his life on Halloween Eve. Tap a panel to see it big.</p>
-        </header>
-        <ol class="comic" id="comic"></ol>
-      </section>
-
-      <!-- the interactive lore: Ducktown after dark -->
-      <section class="section section-wide" id="ducktown">
-        <header class="section-head">
-          <p class="kicker">Chapter two</p>
-          <h2>Ducktown after dark</h2>
-          <p class="lede">Follow the trail from the LeDucks’ porch to the forest. Tap anyone you find to hear their story, and keep your eyes open: <strong>four cryptids</strong> are hiding along the way. Snap them all.</p>
-        </header>
-        <div class="trail" id="trail"></div>
-      </section>
-
-      <!-- trap school -->
-      <section class="section" id="traps">
-        <header class="section-head">
-          <p class="kicker">Chapter three</p>
-          <h2>Trap school</h2>
-          <p class="lede">Every trap on the trail has exactly one right move. Pick it fast to build your streak, just like a real run. Arrow keys work too.</p>
-        </header>
-        <div class="quiz" id="quiz">
-          <div class="quiz-stage">
-            <div class="quiz-hud">
-              <span class="quiz-candy"><span class="art" data-art="candy"></span><b id="quiz-candy">0</b></span>
-              <span class="quiz-mult" id="quiz-mult">x1</span>
+      <main>
+        <!-- the front page -->
+        <section class="front" id="front">
+          <article class="lead">
+            <p class="label">Extra · Sighting on the LeDuck porch</p>
+            <h1 class="headline">Zombie loose in Ducktown; LeDucks give chase</h1>
+            <p class="dek">Family pursues green creature in #13 jersey through farm, marsh and forest. “Run till sunrise,” says witness.</p>
+            <figure class="photo-fig">
+              <div class="photo"><img class="shot" data-photo="chase" alt="The zombie runs ahead of the LeDucks across the farm at night, the family pickup close behind" /></div>
+              <figcaption class="cap">The chase, photographed from a ditch on the farm road. The LeDuck pickup, driven by the family dog, is at left.</figcaption>
+            </figure>
+            <div class="columns">
+              <p class="body"><span class="dropcap">A</span> zombie was sighted on the porch of the LeDuck place shortly after dark, and the family has been after it ever since. Witnesses describe the creature as green, very fast and wearing a Ducktown #13 jersey.</p>
+              <p class="body">Grandpa Jasper LeDuck fired the shot that started the chase. “Didn’t like the look of it,” he said, reloading.</p>
+              <p class="body">The Sun family, the first newcomers in a quarter century, could not be reached. Their son Jay, a sophomore and the school’s pole vault record holder, bought a Halloween mask at the bayou curio shop a day early. Folks at the shop say only sunlight breaks a curse like that.</p>
+              <p class="body">The chase is expected to go on until daybreak. <a href="#story">The whole story, in pictures →</a></p>
             </div>
-            <div class="quiz-trap"><span class="art" id="quiz-art"></span></div>
-            <p class="quiz-name" id="quiz-name"></p>
-            <p class="quiz-by" id="quiz-by"></p>
-            <p class="quiz-result" id="quiz-result" aria-live="polite"></p>
-          </div>
-          <div class="quiz-moves" id="quiz-moves"></div>
-        </div>
-      </section>
+          </article>
 
-      <!-- the wardrobe -->
-      <section class="section" id="wardrobe">
-        <header class="section-head">
-          <p class="kicker">Chapter four</p>
-          <h2>The costume shop was sold out</h2>
-          <p class="lede">Seven outfits, and Jay is painted whole in every one of them, for every move. Try them on.</p>
-        </header>
-        <div class="wardrobe">
-          <div class="runway">
-            <div class="runway-ground art" data-art="ground_farm" data-tile></div>
-            <div class="runway-jay"><span class="art" id="runway-art" data-sheet></span></div>
-          </div>
-          <div class="outfit-info">
-            <p class="rarity" id="outfit-rarity"></p>
-            <h3 id="outfit-name"></h3>
-            <p id="outfit-blurb"></p>
-            <div class="outfits" id="outfits" role="radiogroup" aria-label="Outfits"></div>
-          </div>
-        </div>
-      </section>
-
-      <!-- the art styles -->
-      <section class="section" id="styles">
-        <header class="section-head">
-          <p class="kicker">Chapter five</p>
-          <h2>Five ways to paint a night</h2>
-          <p class="lede">Every frame in DayBreak is painted by hand: no puppets, no rigs, the whole figure in every pose. Then it’s all painted again, four more times. Pick a style and this whole page repaints.</p>
-        </header>
-        <div class="style-picker" id="style-picker" role="radiogroup" aria-label="Art style"></div>
-        <p class="style-blurb" id="style-blurb"></p>
-        <div class="style-show">
-          <figure><span class="art" data-art="lm_house"></span><figcaption>The LeDuck place</figcaption></figure>
-          <figure><span class="art" data-art="fletch_scoop" data-sheet></span><figcaption>Fletch, mid-scoop</figcaption></figure>
-          <figure><span class="art" data-art="intro_zombie"></span><figcaption>ZOMBIE!!!</figcaption></figure>
-        </div>
-      </section>
-
-      <!-- what's past the first sunrise -->
-      <section class="section" id="nights">
-        <header class="section-head">
-          <p class="kicker">Chapter six</p>
-          <h2>The night goes on</h2>
-          <p class="lede">Make it to sunrise and Halloween comes round again, a little worse every year. The farm, the marsh and the forest are only the start.</p>
-        </header>
-        <div class="places">
-          <figure class="place">
-            <div class="place-scene">
-              <div class="place-ground art" data-art="ground_corn" data-tile></div>
-              <span class="art place-arch" data-art="corn_arch"></span>
-              <span class="art place-ride" data-art="veh_hayride_loop" data-sheet></span>
+          <aside class="front-side">
+            <div class="wanted">
+              <p class="wanted-title">Wanted</p>
+              <p class="wanted-by">By the LeDuck family</p>
+              <div class="wanted-pic">
+                <span class="art" data-art="jay_run" data-sheet></span>
+                <button class="cryptid" type="button" data-cryptid="zombie" aria-label="Something peeking out behind the poster"><span class="art" data-art="cry_zombie"></span></button>
+              </div>
+              <p class="wanted-name">One zombie</p>
+              <p class="wanted-desc">Answers to “Jay.” Fast. Jumps fences. Last seen headed for the marsh.</p>
+              <p class="wanted-reward">Reward: candy corn</p>
             </div>
-            <figcaption><b>The Corn Maze</b> <i>Tall. Twisty. Rustling.</i> The whole family comes after you on a hayride, with Rascal driving the tractor.</figcaption>
-          </figure>
-          <figure class="place">
-            <div class="place-scene">
-              <div class="place-ground art" data-art="ground_carnival" data-tile></div>
-              <span class="art place-arch" data-art="carnival_arch"></span>
-              <span class="art place-ride" data-art="veh_train_loop" data-sheet></span>
+
+            <div class="ad">
+              <p class="label ink">Advertisement</p>
+              <span class="art ad-logo" data-art="ui_logo"></span>
+              <p class="ad-line">Run till sunrise.</p>
+              <p class="ad-copy">A hand-painted runner. Free to play on your telephone.</p>
+              <div class="stores">
+                <span class="store"><small>Coming soon</small><b>App Store</b></span>
+                <span class="store"><small>Coming soon</small><b>Google Play</b></span>
+              </div>
             </div>
-            <figcaption><b>The Bayou Carnival</b> <i>Closed. Lit. Laughing.</i> The LeDucks crammed into a stolen kiddie train, and they still won’t give up.</figcaption>
-          </figure>
+          </aside>
+        </section>
+
+        <hr class="rule2" />
+
+        <!-- the opening comic, as the paper's photo spread -->
+        <section class="block" id="story">
+          <p class="label">In pictures · How it happened</p>
+          <ol class="comic" id="comic"></ol>
+        </section>
+
+        <hr class="rule2" />
+
+        <div class="spread">
+          <!-- sports: the four moves, and the quiz -->
+          <article class="block" id="sports">
+            <p class="label">Sports</p>
+            <h2 class="hed">Track star’s four moves beat every trap</h2>
+            <p class="body">Coaches who watched the chase say the Sun boy has exactly one answer for each LeDuck contraption, and never mixes them up. Our diagram:</p>
+            <div class="diagram">
+              <div class="play"><span class="play-arrow" aria-hidden="true">↑</span><div><p class="play-name">Jump</p><p class="play-line">Fairy jars, sticky tape, snares, gators</p></div><span class="art play-art" data-art="trap_jar"></span></div>
+              <div class="play"><span class="play-arrow" aria-hidden="true">→</span><div><p class="play-name">Dash</p><p class="play-line">Stakes, nets, Fletch’s swing</p></div><span class="art play-art" data-art="trap_stake"></span></div>
+              <div class="play"><span class="play-arrow" aria-hidden="true">←</span><div><p class="play-name">Step back</p><p class="play-line">Garlic bombs, steaks, the Bigfoot Box</p></div><span class="art play-art" data-art="trap_garlic"></span></div>
+              <div class="play"><span class="play-arrow" aria-hidden="true">↓</span><div><p class="play-name">Slide</p><p class="play-line">Brain bait at head height</p></div><span class="art play-art" data-art="trap_brain"></span></div>
+            </div>
+            <figure class="photo-fig">
+              <div class="photo"><img class="shot" data-photo="play" alt="Jay runs on through the farm, a trap ahead and the LeDucks on his heels" /></div>
+              <figcaption class="cap">Trap after trap, all night long. Wait for the last moment and it pays: a PERFECT dodge is worth extra candy.</figcaption>
+            </figure>
+
+            <div class="quiz" id="quiz">
+              <div class="quiz-head">
+                <p class="play-name">Test yourself</p>
+                <p class="quiz-score"><span class="art quiz-candy-art" data-art="candy"></span><b id="quiz-candy">0</b> <span id="quiz-mult">x1</span></p>
+              </div>
+              <div class="quiz-stage">
+                <div class="quiz-trap"><span class="art" id="quiz-art"></span></div>
+                <p class="quiz-name" id="quiz-name"></p>
+                <p class="quiz-by" id="quiz-by"></p>
+                <p class="quiz-result" id="quiz-result" aria-live="polite">Pick the one move that beats it. Arrow keys work too.</p>
+              </div>
+              <div class="quiz-moves" id="quiz-moves"></div>
+            </div>
+          </article>
+
+          <!-- society: the LeDucks -->
+          <article class="block col" id="society">
+            <p class="label">Society</p>
+            <h2 class="hed">The LeDucks: two hundred years of being sure</h2>
+            <p class="body">Descendants of founder Marshall LeDuck (1813), the family owns over half of Ducktown and hunts whatever it doesn’t understand. Tap a portrait for the full story.</p>
+            <div class="portraits">
+              <button class="portrait" type="button" data-lore="jasper"><span class="portrait-pic"><span class="art" data-art="jasper_idle" data-sheet></span></span><span class="cap"><b>Grandpa Jasper.</b> Keeper of the shotgun.</span></button>
+              <button class="portrait" type="button" data-lore="fletch"><span class="portrait-pic"><span class="art" data-art="fletch_scoop" data-sheet></span></span><span class="cap"><b>Fletch.</b> Fairy hunter. Never puts the net down.</span></button>
+              <button class="portrait" type="button" data-lore="earl"><span class="portrait-pic"><span class="art" data-art="earl_idle" data-sheet></span></span><span class="cap"><b>Earl.</b> Vampire hunter. Has never seen one.</span></button>
+              <button class="portrait" type="button" data-lore="cletus"><span class="portrait-pic"><span class="art" data-art="cletus_throw" data-sheet></span></span><span class="cap"><b>Cletus.</b> Bigfoot hunter. Biggest beard in the parish.</span></button>
+            </div>
+            <p class="body"><em>Also at large:</em> <button class="inline-link" type="button" data-lore="truck">Rascal</button>, the family dog, who drives the pickup. Throw him an arm and the whole family chases the dog instead.</p>
+
+          </article>
         </div>
-        <ul class="modes">
-          <li class="mode">
-            <h3>Halloween II to XIII</h3>
-            <p>Every sunrise opens the next Halloween: a longer night through all <strong>five places</strong>, with a new <strong>curse mark</strong> to make it harder.</p>
-          </li>
-          <li class="mode">
-            <h3>Daily Challenge</h3>
-            <p>A new night every day, with a twist and a set kit so everyone runs the same Jay. Come back days in a row and the first run pays up to <strong>3,000 candy corn</strong>.</p>
-          </li>
-          <li class="mode">
-            <h3>Survival</h3>
-            <p>No sunrise. Just you, the dark and the LeDucks. Opens after your first sunrise, and the only question is <strong>how far</strong>.</p>
-          </li>
-        </ul>
-      </section>
 
-      <!-- the lore -->
-      <section class="section" id="chronicle">
-        <header class="section-head">
-          <p class="kicker">From the archives</p>
-          <h2>The Ducktown Chronicle</h2>
-          <p class="lede">Two hundred years of monster hunting, and how it all came down on one sophomore.</p>
-        </header>
-        <ol class="chronicle" id="chronicle-list"></ol>
-      </section>
-    </main>
+        <hr class="rule2" />
 
-    <footer class="daybreak" id="daybreak">
-      <div class="daybreak-sky art" data-art="sky_dawn" data-cover></div>
-      <div class="daybreak-ground art" data-art="ground_farm" data-tile></div>
-      <div class="daybreak-jay" aria-hidden="true"><span class="art" data-art="human_cheer" data-sheet></span></div>
-      <div class="daybreak-copy">
-        <div class="daybreak-sun"><span class="art" data-art="sun_wink"></span></div>
-        <h2>You made it to daybreak.</h2>
-        <p>The mask cracks off with the first light. The LeDucks will be back tomorrow night.</p>
-        <span class="cta cta-soon">Coming soon to iPhone and Android</span>
-        <p class="fine">
-          <a href="./privacy.html">Privacy policy</a>
-          <span aria-hidden="true">·</span>
-          <a href="./support.html">Support</a>
-          <span aria-hidden="true">·</span>
-          <span>© 2026 Continuum Creative, LLC</span>
-        </p>
-      </div>
-    </footer>
+        <!-- the archives: two hundred years of Ducktown -->
+        <section class="block archives" id="archives">
+          <p class="label">From the archives · Two hundred years of Ducktown</p>
+          <ol class="chronicle" id="chronicle-list"></ol>
+          <button class="cryptid cryptid-vampire" type="button" data-cryptid="vampire" aria-label="Someone peeking out from the archives"><span class="art" data-art="cry_vampire"></span></button>
+        </section>
+
+        <hr class="rule2" />
+
+        <div class="spread">
+          <!-- the almanac: the five places -->
+          <article class="block" id="almanac">
+            <p class="label">Weather &amp; almanac</p>
+            <h2 class="hed">Tonight’s route forecast</h2>
+            <table class="forecast">
+              <thead><tr><th scope="col">Place</th><th scope="col">Conditions</th><th scope="col"><span class="sr">Landmark</span></th></tr></thead>
+              <tbody>
+                <tr><td><b>The Farm</b></td><td><i>Dark. Calm. Too calm.</i></td><td><span class="art" data-art="lm_house"></span></td></tr>
+                <tr><td><b>The Marsh</b></td><td><i>Dangerous. Tense. Wet.</i></td><td><span class="art" data-art="marsh_shack"></span></td></tr>
+                <tr><td><b>The Forest</b></td><td><i>Dark. Dangerous. Creepy.</i></td><td><span class="art" data-art="forest_pine_a"></span></td></tr>
+                <tr><td><b>The Corn Maze</b><span class="tag">Halloween II and on</span></td><td><i>Tall. Twisty. Rustling.</i></td><td><span class="art" data-art="corn_arch"></span></td></tr>
+                <tr><td><b>The Bayou Carnival</b><span class="tag">Halloween II and on</span></td><td><i>Closed. Lit. Laughing.</i></td><td><span class="art" data-art="carnival_arch"></span></td></tr>
+              </tbody>
+            </table>
+            <figure class="photo-fig">
+              <div class="photo"><img class="shot" data-photo="carnival" alt="At the Bayou Carnival, Jay runs past the Ferris wheel with the LeDucks behind" /></div>
+              <figcaption class="cap">The Bayou Carnival, closed for the season. The LeDucks arrived in a stolen kiddie train.</figcaption>
+            </figure>
+            <div class="sunrise">
+              <span class="art" data-art="sun_wink"></span>
+              <p><b>Sunrise:</b> first light breaks the curse. Until then, keep running.</p>
+              <button class="cryptid cryptid-fairy" type="button" data-cryptid="fairy" aria-label="Something glowing by the almanac"><span class="art" data-art="cry_fairy"></span></button>
+            </div>
+          </article>
+
+          <!-- arts: the five styles, and the fashion page -->
+          <article class="block col" id="arts">
+            <p class="label">Arts</p>
+            <h2 class="hed">One night, painted five ways</h2>
+            <p class="body">Every pose is painted whole by hand, then the whole game is painted again in four more styles. Pick one and this whole paper reprints in it.</p>
+            <figure class="photo-fig">
+              <div class="photo"><span class="art arts-pic" data-art="intro_zombie"></span></div>
+              <figcaption class="cap" id="style-blurb"></figcaption>
+            </figure>
+            <div class="style-picker" id="style-picker" role="radiogroup" aria-label="Art style"></div>
+
+            <div class="fashion">
+              <p class="label">Fashion</p>
+              <h3 class="hed hed-small">The costume shop was sold out</h3>
+              <div class="fashion-row">
+                <div class="runway"><span class="art" id="runway-art"></span></div>
+                <div class="outfit-info">
+                  <p class="rarity" id="outfit-rarity"></p>
+                  <p class="outfit-name" id="outfit-name"></p>
+                  <p class="body" id="outfit-blurb"></p>
+                </div>
+              </div>
+              <div class="outfits" id="outfits" role="radiogroup" aria-label="Outfits"></div>
+            </div>
+          </article>
+        </div>
+
+        <hr class="rule2" />
+
+        <!-- classifieds -->
+        <section class="block" id="classifieds">
+          <p class="label">Classifieds</p>
+          <div class="classifieds">
+            <div class="classified"><h3>Halloween II to XIII</h3><p>Made it to sunrise? Halloween comes round again: a longer night through all five places, and a new curse mark each year.</p></div>
+            <div class="classified"><h3>Daily Challenge</h3><p>A new night every day, the same kit for everyone. Come back days running: up to 3,000 candy corn.</p></div>
+            <div class="classified"><h3>Survival</h3><p>No sunrise. No mercy. Just you, the dark and the LeDucks. How far?</p></div>
+            <div class="classified classified-cryptids">
+              <div><h3>Cryptid sightings</h3><p>Four reported in this edition: a fairy, a vampire, Bigfoot and a real zombie. Look behind things, and snap all four.</p></div>
+              <button class="cryptid" type="button" data-cryptid="bigfoot" aria-label="Something big behind the classifieds"><span class="art" data-art="cry_bigfoot"></span></button>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <hr class="rule" />
+      <footer class="folio">
+        <span>© 2026 Continuum Creative, LLC · Printed in Ducktown</span>
+        <span><a href="./privacy.html">Privacy policy</a> · <a href="./support.html">Support</a></span>
+      </footer>
+    </div>
 
     <dialog class="card" id="card" aria-labelledby="card-name">
       <button class="card-close" type="button" id="card-close" aria-label="Close">×</button>
       <div class="card-art"><span class="art" id="card-art"></span></div>
       <div class="card-text">
-        <p class="card-role" id="card-role"></p>
-        <h3 id="card-name"></h3>
-        <p id="card-body"></p>
+        <p class="label" id="card-role"></p>
+        <h3 class="hed" id="card-name"></h3>
+        <p class="body" id="card-body"></p>
         <div class="card-traps" id="card-traps"></div>
       </div>
     </dialog>
@@ -218,7 +256,7 @@
     <dialog class="lightbox" id="lightbox" aria-label="Comic panel">
       <button class="card-close" type="button" id="lightbox-close" aria-label="Close">×</button>
       <span class="art" id="lightbox-art"></span>
-      <p id="lightbox-cap"></p>
+      <p class="cap" id="lightbox-cap"></p>
     </dialog>
 
     <div class="flash" id="flash" aria-hidden="true"></div>
